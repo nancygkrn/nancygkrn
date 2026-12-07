@@ -8,7 +8,8 @@ Staff Product Manager learning front-end development. I build small web apps bec
 
 - **[World Clock App](https://github.com/nancygkrn/World-Clock-App)**: live times across cities. 
 - **[High Protein Recipe Generator](https://github.com/nancygkrn/-High-Protein-Recipe-Generator)**: AI-generated recipes from a prompt. 
-- **[Weather App](https://github.com/nancygkrn/SheCodes-Weather-app)**: city search with current weather and forecast. 
+- **[Weather App](https://github.com/nancygkrn/SheCodes-Weather-app)**: city search with current weather and forecast.
+- **[Weather App with Pythong](https://github.com/nancygkrn/Pokemon-API-connector)**: city search with current weather and forecast.
 - **[Pokemon API Connector](https://github.com/nancygkrn/Pokemon-API-connector)**: fetches and displays Pokemon data from a public API. 
 
 ## Tech
